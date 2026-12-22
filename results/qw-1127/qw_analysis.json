@@ -1,0 +1,326 @@
+{
+  "seed": 20761201,
+  "trial": false,
+  "reports": {
+    "results/qw-1127/out_qw_a/qw_report_a.json": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "results/qw-1127/out_qw_b/qw_report_b.json": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "results/qw-1127/out_qw_c/qw_report_c.json": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "results/qw-1127/out_qw_d/qw_report_d.json": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+  },
+  "estimator": {
+    "variant": "contrast",
+    "layers": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      28
+    ],
+    "stride": 256,
+    "sink": 4
+  },
+  "n_sessions": 600,
+  "n_questions": 3600,
+  "complete": true,
+  "primary_run": true,
+  "H_QW1_pos_vs_class": {
+    "comparison": "POS vs CLASS",
+    "n_questions": 3600,
+    "diff": -0.009444444444444445,
+    "ci95": [
+      -0.024722222222222222,
+      0.005555555555555556
+    ],
+    "a_only": 364,
+    "b_only": 398,
+    "mcnemar_p": 0.23188400700972708,
+    "non_inferior": false
+  },
+  "H_QW2_win_vs_pos": {
+    "comparison": "WIN vs POS",
+    "n_questions": 3600,
+    "diff": 0.058333333333333334,
+    "ci95": [
+      0.04527777777777778,
+      0.07166666666666667
+    ],
+    "a_only": 392,
+    "b_only": 182,
+    "mcnemar_p": 1.1096015558958267e-18,
+    "better": true
+  },
+  "secondary": {
+    "accuracy_by_mode": {
+      "CLASS": 0.47333333333333333,
+      "K1": 0.45,
+      "POS": 0.4638888888888889,
+      "WIN": 0.5222222222222223,
+      "WIN_GOLD": 0.5216666666666666
+    },
+    "accuracy_tests": {
+      "K1_vs_CLASS": {
+        "comparison": "K1 vs CLASS",
+        "n_questions": 3600,
+        "diff": -0.023333333333333334,
+        "ci95": [
+          -0.04083333333333333,
+          -0.006111111111111111
+        ],
+        "a_only": 405,
+        "b_only": 489,
+        "mcnemar_p": 0.005474923528396038,
+        "non_inferior": false
+      },
+      "WIN_vs_CLASS": {
+        "comparison": "WIN vs CLASS",
+        "n_questions": 3600,
+        "diff": 0.04888888888888889,
+        "ci95": [
+          0.03361111111111111,
+          0.06416666666666666
+        ],
+        "a_only": 450,
+        "b_only": 274,
+        "mcnemar_p": 6.343457139609311e-11,
+        "non_inferior": true
+      },
+      "WIN_GOLD_vs_POS": {
+        "comparison": "WIN_GOLD vs POS",
+        "n_questions": 3600,
+        "diff": 0.057777777777777775,
+        "ci95": [
+          0.044444444444444446,
+          0.07083333333333333
+        ],
+        "a_only": 395,
+        "b_only": 187,
+        "mcnemar_p": 4.172076858441876e-18,
+        "better": true
+      },
+      "WIN_GOLD_vs_CLASS": {
+        "comparison": "WIN_GOLD vs CLASS",
+        "n_questions": 3600,
+        "diff": 0.04833333333333333,
+        "ci95": [
+          0.03305555555555555,
+          0.06333333333333334
+        ],
+        "a_only": 453,
+        "b_only": 279,
+        "mcnemar_p": 1.3282523486168234e-10,
+        "non_inferior": true
+      },
+      "WIN_vs_WIN_GOLD": {
+        "comparison": "WIN vs WIN_GOLD",
+        "n_questions": 3600,
+        "diff": 0.0005555555555555556,
+        "ci95": [
+          -0.004166666666666667,
+          0.005
+        ],
+        "a_only": 37,
+        "b_only": 35,
+        "mcnemar_p": 0.9062943247030809,
+        "non_inferior": true
+      }
+    },
+    "WIN_vs_POS_where_window_moved": {
+      "comparison": "WIN vs POS",
+      "n_questions": 3029,
+      "diff": 0.06932981181908221,
+      "ci95": [
+        0.05370675453047776,
+        0.08523290386521308
+      ],
+      "a_only": 392,
+      "b_only": 182,
+      "mcnemar_p": 1.1096015558958267e-18,
+      "better": true
+    },
+    "by_cluster_index": {
+      "0": {
+        "n": 600,
+        "accuracy": {
+          "CLASS": 0.495,
+          "K1": 0.5316666666666666,
+          "POS": 0.525,
+          "WIN": 0.5333333333333333,
+          "WIN_GOLD": 0.5333333333333333
+        },
+        "win_hit_rate": 1.0,
+        "win_is_pos_rate": 0.0,
+        "WIN_vs_POS": 0.008333333333333333,
+        "POS_vs_CLASS": 0.03
+      },
+      "1": {
+        "n": 600,
+        "accuracy": {
+          "CLASS": 0.30666666666666664,
+          "K1": 0.335,
+          "POS": 0.325,
+          "WIN": 0.32166666666666666,
+          "WIN_GOLD": 0.335
+        },
+        "win_hit_rate": 0.9983333333333333,
+        "win_is_pos_rate": 0.0,
+        "WIN_vs_POS": -0.0033333333333333335,
+        "POS_vs_CLASS": 0.018333333333333333
+      },
+      "3": {
+        "n": 600,
+        "accuracy": {
+          "CLASS": 0.33166666666666667,
+          "K1": 0.3233333333333333,
+          "POS": 0.3233333333333333,
+          "WIN": 0.37333333333333335,
+          "WIN_GOLD": 0.38
+        },
+        "win_hit_rate": 1.0,
+        "win_is_pos_rate": 0.0,
+        "WIN_vs_POS": 0.05,
+        "POS_vs_CLASS": -0.008333333333333333
+      },
+      "4": {
+        "n": 600,
+        "accuracy": {
+          "CLASS": 0.5233333333333333,
+          "K1": 0.5216666666666666,
+          "POS": 0.5083333333333333,
+          "WIN": 0.635,
+          "WIN_GOLD": 0.6183333333333333
+        },
+        "win_hit_rate": 1.0,
+        "win_is_pos_rate": 0.0,
+        "WIN_vs_POS": 0.12666666666666668,
+        "POS_vs_CLASS": -0.015
+      },
+      "6": {
+        "n": 600,
+        "accuracy": {
+          "CLASS": 0.5816666666666667,
+          "K1": 0.5083333333333333,
+          "POS": 0.47,
+          "WIN": 0.6333333333333333,
+          "WIN_GOLD": 0.6316666666666667
+        },
+        "win_hit_rate": 1.0,
+        "win_is_pos_rate": 0.0,
+        "WIN_vs_POS": 0.16333333333333333,
+        "POS_vs_CLASS": -0.11166666666666666
+      },
+      "7": {
+        "n": 600,
+        "accuracy": {
+          "CLASS": 0.6016666666666667,
+          "K1": 0.48,
+          "POS": 0.6316666666666667,
+          "WIN": 0.6366666666666667,
+          "WIN_GOLD": 0.6316666666666667
+        },
+        "win_hit_rate": 1.0,
+        "win_is_pos_rate": 0.9516666666666667,
+        "WIN_vs_POS": 0.005,
+        "POS_vs_CLASS": 0.03
+      }
+    },
+    "estimator": {
+      "hit_rate": 0.9997222222222222,
+      "win_is_pos_rate": 0.15861111111111112,
+      "median_seconds": 1.5263504485000112
+    },
+    "parse_rate": {
+      "CLASS": 1.0,
+      "K1": 1.0,
+      "POS": 1.0,
+      "WIN": 1.0,
+      "WIN_GOLD": 1.0
+    },
+    "gold_distribution": {
+      "A": 900,
+      "B": 900,
+      "C": 900,
+      "D": 900
+    },
+    "choice_distribution": {
+      "CLASS": {
+        "A": 432,
+        "B": 1813,
+        "C": 768,
+        "D": 587,
+        "none": 0
+      },
+      "K1": {
+        "A": 804,
+        "B": 1464,
+        "C": 761,
+        "D": 571,
+        "none": 0
+      },
+      "POS": {
+        "A": 671,
+        "B": 1505,
+        "C": 816,
+        "D": 608,
+        "none": 0
+      },
+      "WIN": {
+        "A": 733,
+        "B": 1532,
+        "C": 761,
+        "D": 574,
+        "none": 0
+      },
+      "WIN_GOLD": {
+        "A": 727,
+        "B": 1522,
+        "C": 762,
+        "D": 589,
+        "none": 0
+      }
+    },
+    "accuracy_by_gold_letter": {
+      "A": {
+        "CLASS": 0.2577777777777778,
+        "K1": 0.3988888888888889,
+        "POS": 0.3377777777777778,
+        "WIN": 0.44,
+        "WIN_GOLD": 0.4388888888888889
+      },
+      "B": {
+        "CLASS": 0.8088888888888889,
+        "K1": 0.6422222222222222,
+        "POS": 0.6644444444444444,
+        "WIN": 0.7611111111111111,
+        "WIN_GOLD": 0.75
+      },
+      "C": {
+        "CLASS": 0.4622222222222222,
+        "K1": 0.4255555555555556,
+        "POS": 0.4711111111111111,
+        "WIN": 0.48777777777777775,
+        "WIN_GOLD": 0.4922222222222222
+      },
+      "D": {
+        "CLASS": 0.36444444444444446,
+        "K1": 0.3333333333333333,
+        "POS": 0.38222222222222224,
+        "WIN": 0.4,
+        "WIN_GOLD": 0.40555555555555556
+      }
+    },
+    "median_seconds_by_device": {
+      "NVIDIA RTX PRO 6000 Blackwell Server Edition": {
+        "CLASS": 4.019718206000107,
+        "K1": 2.276321706499857,
+        "POS": 3.159216603500113,
+        "WIN": 6.76439981599998,
+        "WIN_GOLD": 6.82796991299972,
+        "sender_prefill": 1.84005239000021,
+        "n_sessions": 600
+      }
+    }
+  }
+}

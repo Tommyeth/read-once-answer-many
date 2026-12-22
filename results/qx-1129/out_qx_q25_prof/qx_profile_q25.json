@@ -1,0 +1,203 @@
+{
+  "stage": "qx-profile",
+  "pair": "q25s7",
+  "sender": "Qwen/Qwen2.5-7B",
+  "receiver": "Qwen/Qwen2.5-7B-Instruct",
+  "split": "train",
+  "seed": 20761901,
+  "sessions": 40,
+  "budget_tokens": 4096,
+  "stride": 256,
+  "sink": 4,
+  "layer_hit_rates": {
+    "raw": [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.31666666666666665,
+      0.17083333333333334,
+      0.16666666666666666,
+      0.30416666666666664,
+      0.4875,
+      0.17916666666666667,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.25833333333333336,
+      0.19166666666666668,
+      0.5083333333333333,
+      0.25416666666666665,
+      0.7,
+      0.36666666666666664,
+      0.325,
+      0.5916666666666667,
+      0.20833333333333334,
+      0.2708333333333333,
+      0.31666666666666665,
+      0.19166666666666668,
+      0.30416666666666664,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    "contrast": [
+      0.15,
+      0.20833333333333334,
+      0.5166666666666667,
+      0.6875,
+      0.9583333333333334,
+      0.9125,
+      0.4791666666666667,
+      0.7666666666666667,
+      0.9708333333333333,
+      0.8083333333333333,
+      0.875,
+      0.9291666666666667,
+      0.9375,
+      0.3875,
+      0.9875,
+      0.9083333333333333,
+      0.9666666666666667,
+      0.9875,
+      0.42916666666666664,
+      0.9875,
+      0.8458333333333333,
+      0.8958333333333334,
+      0.9916666666666667,
+      0.8791666666666667,
+      0.8708333333333333,
+      0.8333333333333334,
+      0.8541666666666666,
+      0.8541666666666666
+    ]
+  },
+  "selection": {
+    "raw": {
+      "layers": [
+        4,
+        8,
+        14,
+        16,
+        17,
+        18,
+        19,
+        22
+      ],
+      "combined_hit_rate": 0.5041666666666667
+    },
+    "contrast": {
+      "layers": [
+        4,
+        8,
+        12,
+        14,
+        16,
+        17,
+        19,
+        22
+      ],
+      "combined_hit_rate": 0.9958333333333333
+    }
+  },
+  "variant": "contrast",
+  "layers": [
+    4,
+    8,
+    12,
+    14,
+    16,
+    17,
+    19,
+    22
+  ],
+  "checks": [
+    {
+      "session": 0,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"global_raft\",\"canary_rc1\"],\"choice\":\"A\"}"
+    },
+    {
+      "session": 0,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"passthrough\",\"frozen_lts\"],\"choice\":\"A\"}"
+    },
+    {
+      "session": 0,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"degraded_readonly\",\"hotfix_v2\"],\"choice\":\"C\"}"
+    },
+    {
+      "session": 0,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"standard_1_2\",\"passthrough\"],\"choice\":\"B\"}"
+    },
+    {
+      "session": 0,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"degraded_readonly\",\"global_raft\"],\"choice\":\"C\"}"
+    },
+    {
+      "session": 0,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"global_raft\",\"standard_1_2\"],\"choice\":\"C\"}"
+    },
+    {
+      "session": 1,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"local_majority\",\"hotfix_v2\"],\"choice\":\"B\"}"
+    },
+    {
+      "session": 1,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"strict_mtls\",\"degraded_readonly\"],\"choice\":\"B\"}"
+    },
+    {
+      "session": 1,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"degraded_readonly\",\"write_through\"],\"choice\":\"C\"}"
+    },
+    {
+      "session": 1,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"bypassed\",\"degraded_readonly\"],\"choice\":\"A\"}"
+    },
+    {
+      "session": 1,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"bypassed\",\"frozen_lts\"],\"choice\":\"B\"}"
+    },
+    {
+      "session": 1,
+      "kv_max_abs_diff": 0.0,
+      "same_text": true,
+      "parsed": true,
+      "text": "{\"values\":[\"warm_local\",\"standard_1_2\"],\"choice\":\"D\"}"
+    }
+  ],
+  "check_ok": true,
+  "parse_rate": 1.0,
+  "status": "complete",
+  "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+}
